@@ -1,7 +1,9 @@
-export default function Page() {
+import BlogContent from "@/components/blog_content";
+
+export default async function Page() {
   return (
-    <div>
-      <h1>hello world</h1>
+    <div className="mx-auto max-w-7xl">
+      <BlogContent />
     </div>
   );
 }
