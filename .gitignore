@@ -42,3 +42,5 @@ next-env.d.ts
 
 .DS_Store
 yarn.lock
+package-lock.json
+package.json

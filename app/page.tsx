@@ -1,9 +1,12 @@
 import BlogContent from "@/components/blog_content";
+import ContentSection from "@/components/content-section";
+import Header from "@/components/header";
 
 export default async function Page() {
   return (
-    <div className="mx-auto max-w-7xl">
-      <BlogContent />
-    </div>
+    <>
+      <Header />
+      <ContentSection />
+    </>
   );
 }
